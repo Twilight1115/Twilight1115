@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# About Me
+Hi I'm Twilight1115, I'm ready to learn more computer knowledge
+- I'm currently studing on YNU
+- I'm currently learning IoT
+- I like to play soccer
+- I'm currently a GitHub freshman
